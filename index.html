@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta name="author" content="Dental Pro" />
+    <meta
+      name="description"
+      content="Dental Pro - مركز متخصص لرعاية وصحة الأسنان"
+    />
+
+    <link rel="icon" href="images/logo.png" type="image/x-icon" />
+
+    <title>Dental Pro |</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+
+    <!-- JavaScript -->
+    <script src="js/main.js" defer></script>
+  </head>
+
+  <body>
+    <header>
+      <nav class="navbar">
+        <a href="#" class="logo">
+          <span class="logo-icon">
+            <i class="fa-solid fa-tooth"></i>
+          </span>
+          <span>DENTAL <b>PRO</b></span>
+        </a>
+
+        <ul class="nav-links">
+          <li><a href="#" class="active">الرئيسية</a></li>
+          <li><a href="#about">عن العيادة</a></li>
+          <li><a href="#services">خدماتنا</a></li>
+          <li><a href="#doctors">الأطباء</a></li>
+          <li><a href="#contact">تواصل معنا</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button class="theme-btn" id="themeBtn" aria-label="تغيير المظهر">
+            <i class="fa-solid fa-moon"></i>
+          </button>
+
+          <button
+            class="menu-btn"
+            id="menuBtn"
+            aria-label="فتح القائمة"
+            aria-expanded="false"
+          >
+            <i class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+      </nav>
+
+      <!-- Sidebar Overlay -->
+      <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+      <!-- Mobile Sidebar -->
+      <aside class="mobile-sidebar" id="mobileSidebar">
+        <div class="sidebar-header">
+          <a href="#" class="sidebar-logo">
+            <span class="sidebar-logo-icon">
+              <i class="fa-solid fa-tooth"></i>
+            </span>
+
+            <span>DENTAL <b>PRO</b></span>
+          </a>
+
+          <button
+            class="sidebar-close"
+            id="sidebarClose"
+            aria-label="إغلاق القائمة"
+          >
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+
+        <div class="sidebar-divider"></div>
+
+        <div class="sidebar-content">
+          <span class="sidebar-title">القائمة الرئيسية</span>
+
+          <ul class="sidebar-links">
+            <li>
+              <a href="#" class="active">
+                <i class="fa-solid fa-house"></i>
+                <span>الرئيسية</span>
+                <i class="fa-solid fa-angle-left arrow"></i>
+              </a>
+            </li>
+
+            <li>
+              <a href="#about">
+                <i class="fa-solid fa-circle-info"></i>
+                <span>عن العيادة</span>
+                <i class="fa-solid fa-angle-left arrow"></i>
+              </a>
+            </li>
+
+            <li>
+              <a href="#services">
+                <i class="fa-solid fa-tooth"></i>
+                <span>خدماتنا</span>
+                <i class="fa-solid fa-angle-left arrow"></i>
+              </a>
+            </li>
+
+            <li>
+              <a href="#doctors">
+                <i class="fa-solid fa-user-doctor"></i>
+                <span>الأطباء</span>
+                <i class="fa-solid fa-angle-left arrow"></i>
+              </a>
+            </li>
+
+            <li>
+              <a href="#contact">
+                <i class="fa-solid fa-headset"></i>
+                <span>تواصل معنا</span>
+                <i class="fa-solid fa-angle-left arrow"></i>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="sidebar-footer">
+          <div class="sidebar-footer-icon">
+            <i class="fa-solid fa-heart-pulse"></i>
+          </div>
+
+          <p>ابتسامتك هي أولويتنا</p>
+          <span>Dental Pro - رعاية تستحق ثقتك</span>
+        </div>
+      </aside>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-container">
+          <div class="hero-content">
+            <span class="hero-label">
+              <i class="fa-solid fa-shield-heart"></i>
+              ابتسامتك تستحق الأفضل
+            </span>
+
+            <h1>
+              ابتسامة صحية تبدأ من
+              <span>Dental Pro</span>
+            </h1>
+
+            <p>
+              نقدم لك رعاية متكاملة لصحة أسنانك باستخدام أحدث التقنيات الطبية
+              وعلى أيدي فريق متخصص يهتم براحتك وابتسامتك.
+            </p>
+
+            <div class="hero-buttons">
+              <a href="#appointment" class="primary-btn">
+                احجز موعدك الآن
+                <i class="fa-solid fa-arrow-left"></i>
+              </a>
+
+              <a href="#services" class="secondary-btn"> اكتشف خدماتنا </a>
+            </div>
+
+            <div class="hero-info">
+              <div class="info-item">
+                <i class="fa-solid fa-user-doctor"></i>
+                <div>
+                  <strong>فريق متخصص</strong>
+                  <span>رعاية طبية متميزة</span>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <i class="fa-solid fa-heart-pulse"></i>
+                <div>
+                  <strong>رعاية متكاملة</strong>
+                  <span>اهتمام بصحة أسنانك</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="image-wrapper">
+            <img src="images/doctor.png" alt="طبيب أسنان في Dental Pro" />
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="contact">
+      <div class="footer-container">
+        <!-- BRAND -->
+        <div class="footer-brand">
+          <a href="#" class="footer-logo">
+            <span class="footer-logo-icon">
+              <i class="fa-solid fa-tooth"></i>
+            </span>
+
+            <span>DENTAL <b>PRO</b></span>
+          </a>
+
+          <p>
+            نهتم بصحة أسنانك ونسعى دائمًا لمنحك ابتسامة صحية ومشرقة من خلال أفضل
+            الخدمات الطبية وأحدث التقنيات.
+          </p>
+
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook">
+              <i class="fa-brands fa-facebook-f"></i>
+            </a>
+
+            <a href="#" aria-label="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <a href="#" aria-label="WhatsApp">
+              <i class="fa-brands fa-whatsapp"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- QUICK LINKS -->
+        <div class="footer-links">
+          <h3>روابط سريعة</h3>
+
+          <ul>
+            <li><a href="#">الرئيسية</a></li>
+            <li><a href="#about">عن العيادة</a></li>
+            <li><a href="#services">خدماتنا</a></li>
+            <li><a href="#doctors">الأطباء</a></li>
+            <li><a href="#contact">تواصل معنا</a></li>
+          </ul>
+        </div>
+
+        <!-- SERVICES -->
+        <div class="footer-links">
+          <h3>خدماتنا</h3>
+
+          <ul>
+            <li><a href="#services">تنظيف الأسنان</a></li>
+            <li><a href="#services">تبييض الأسنان</a></li>
+            <li><a href="#services">تقويم الأسنان</a></li>
+            <li><a href="#services">زراعة الأسنان</a></li>
+            <li><a href="#services">علاج العصب</a></li>
+          </ul>
+        </div>
+
+        <!-- CONTACT -->
+        <div class="footer-contact">
+          <h3>تواصل معنا</h3>
+
+          <div class="contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>عنوان العيادة يضاف هنا</span>
+          </div>
+
+          <div class="contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <span>رقم الهاتف يضاف هنا</span>
+          </div>
+
+          <div class="contact-item">
+            <i class="fa-solid fa-clock"></i>
+            <span>مواعيد العمل: يتم تحديدها لاحقًا</span>
+          </div>
+
+          <div class="contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            <span>البريد الإلكتروني يضاف هنا</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- FOOTER BOTTOM -->
+      <div class="footer-bottom">
+        <p>© 2026 <span>DENTAL PRO</span> - جميع الحقوق محفوظة.</p>
+
+        <a href="#">
+          صُمم بعناية لابتسامتك
+          <i class="fa-solid fa-heart"></i>
+        </a>
+      </div>
+    </footer>
+
+    <button
+      class="back-to-top"
+      id="backToTop"
+      aria-label="العودة إلى أعلى الصفحة"
+    >
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+  </body>
+</html>

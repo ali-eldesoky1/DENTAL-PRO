@@ -1,0 +1,386 @@
+/* ========================================
+   1. LARGE SCREENS
+======================================== */
+
+@media (max-width: 1200px) {
+  .navbar {
+    width: 94%;
+    padding: 0 22px;
+  }
+
+  .nav-links {
+    gap: 20px;
+  }
+
+  .hero-container {
+    width: 92%;
+    gap: 40px;
+  }
+
+  .image-wrapper {
+    width: 430px;
+  }
+
+  .hero-content h1 {
+    font-size: 45px;
+  }
+}
+
+/* ========================================
+   2. TABLETS
+======================================== */
+
+@media (max-width: 992px) {
+  .navbar {
+    height: 75px;
+    padding: 0 20px;
+  }
+
+  .nav-links {
+    gap: 15px;
+  }
+
+  .nav-links a {
+    font-size: 12px;
+  }
+
+  .logo {
+    font-size: 18px;
+  }
+
+  .logo-icon {
+    width: 38px;
+    height: 38px;
+  }
+
+  .hero {
+    padding: 60px 0;
+  }
+
+  .hero-container {
+    gap: 25px;
+  }
+
+  .hero-content h1 {
+    font-size: 38px;
+  }
+
+  .hero-content p {
+    font-size: 14px;
+  }
+
+  .image-wrapper {
+    width: 380px;
+  }
+
+  .hero-info {
+    gap: 18px;
+  }
+
+  .info-item {
+    gap: 8px;
+  }
+}
+
+/* ========================================
+   3. MOBILE NAVBAR
+======================================== */
+
+@media (max-width: 768px) {
+  .navbar {
+    width: 94%;
+    height: 72px;
+
+    padding: 0 15px;
+
+    margin: 15px auto;
+
+    top: 10px;
+  }
+
+  .logo {
+    font-size: 18px;
+  }
+
+  .logo-icon {
+    width: 38px;
+    height: 38px;
+  }
+
+  .nav-actions {
+    gap: 8px;
+  }
+
+  .theme-btn,
+  .menu-btn {
+    width: 40px;
+    height: 40px;
+  }
+
+  .menu-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  /* MOBILE MENU */
+
+  .nav-links {
+    position: absolute;
+
+    top: calc(100% + 12px);
+    right: 0;
+
+    width: 100%;
+
+    padding: 15px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+
+    gap: 5px;
+
+    background: var(--bg);
+
+    border: 1px solid var(--border);
+    border-radius: 16px;
+
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+
+    opacity: 0;
+    visibility: hidden;
+
+    transform: translateY(-10px);
+
+    transition: 0.3s ease;
+
+    z-index: 1000;
+  }
+
+  .nav-links.active {
+    opacity: 1;
+    visibility: visible;
+
+    transform: translateY(0);
+  }
+
+  .nav-links li {
+    width: 100%;
+  }
+
+  .nav-links a {
+    display: block;
+
+    width: 100%;
+
+    padding: 12px 15px;
+
+    font-size: 14px;
+
+    border-radius: 10px;
+  }
+
+  .nav-links a:hover {
+    background: var(--bg-secondary);
+  }
+
+  /* HERO */
+
+  .hero {
+    padding: 45px 0 65px;
+  }
+
+  .hero-container {
+    width: 90%;
+
+    flex-direction: column;
+
+    gap: 55px;
+
+    text-align: center;
+  }
+
+  .hero-content {
+    width: 100%;
+    order: 1;
+  }
+
+  .hero-image,
+  .image-wrapper {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .image-wrapper {
+    width: min(440px, 90vw);
+    aspect-ratio: 3 / 2;
+    margin: auto;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(32px, 7vw, 45px);
+    line-height: 1.7;
+  }
+
+  .hero-content p {
+    margin: 15px auto 0;
+    max-width: 600px;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .hero-info {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+  }
+
+  .info-item {
+    text-align: right;
+  }
+}
+
+/* ========================================
+   4. SMALL MOBILE
+======================================== */
+
+@media (max-width: 480px) {
+  .navbar {
+    width: 94%;
+    height: 66px;
+
+    padding: 0 12px;
+  }
+
+  .logo {
+    font-size: 16px;
+    gap: 7px;
+  }
+
+  .logo-icon {
+    width: 35px;
+    height: 35px;
+
+    font-size: 17px;
+    border-radius: 10px;
+  }
+
+  .theme-btn,
+  .menu-btn {
+    width: 37px;
+    height: 37px;
+
+    font-size: 14px;
+  }
+
+  .hero {
+    padding: 35px 0 50px;
+  }
+
+  .hero-container {
+    width: 92%;
+    gap: 40px;
+  }
+
+  .hero-label {
+    font-size: 11px;
+    padding: 8px 13px;
+  }
+
+  .hero-content h1 {
+    font-size: 32px;
+    line-height: 1.7;
+  }
+
+  .hero-content p {
+    font-size: 13px;
+    line-height: 2;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .primary-btn,
+  .secondary-btn {
+    width: 100%;
+    padding: 13px;
+    font-size: 13px;
+  }
+
+  .hero-info {
+    flex-direction: column;
+    align-items: flex-start;
+
+    width: fit-content;
+
+    margin: 35px auto 0;
+    gap: 20px;
+  }
+
+  .info-item {
+    width: 100%;
+  }
+
+  .image-wrapper {
+    width: 95%;
+    max-width: 360px;
+  }
+}
+
+/* ========================================
+   5. EXTRA SMALL SCREENS
+======================================== */
+
+@media (max-width: 350px) {
+  .navbar {
+    padding: 0 9px;
+  }
+
+  .logo {
+    font-size: 14px;
+  }
+
+  .logo-icon {
+    width: 32px;
+    height: 32px;
+  }
+
+  .nav-actions {
+    gap: 5px;
+  }
+
+  .theme-btn,
+  .menu-btn {
+    width: 34px;
+    height: 34px;
+  }
+
+  .hero-content h1 {
+    font-size: 27px;
+  }
+
+  .hero-info {
+    width: 100%;
+  }
+}
+
+/* ========================================
+   6. REDUCED MOTION
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
